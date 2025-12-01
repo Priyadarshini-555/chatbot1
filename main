@@ -1,0 +1,10 @@
+<html><head> Chatbot</head?
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  chat-icon="https:&#x2F;&#x2F;thumbs.dreamstime.com&#x2F;z&#x2F;vector-illustration-ice-cream-shop-building-bright-banner-54376713.jpg?ct=jpeg"
+  intent="WELCOME"
+  chat-title="IceCreamBot"
+  agent-id="a881888c-015b-43c4-9f1a-a5ab7e2b9b02"
+  language-code="en"
+></df-messenger>
+</html>
